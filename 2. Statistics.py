@@ -777,8 +777,8 @@ def main():
     # Generate the instance for the ComputePValue
     ComputePValueInstance = ComputePValue()
     # Call the class to compute the P-value
-    pValue = ComputePValueInstance.Computation(femaleReportsPercent, totalReports)
-
+    chi2Statistic, pValue = ComputePValueInstance.Computation(femaleReports, totalReports)
+    
     # Generate a txt file with all the statistics
     saveStatisticsTxt(unknownGenderCount, totalReports, numberJournals, numberCountries, femaleReports,
                       femaleReportsPercent, firstCountry, secondCountry, thirdCountry, lastCountry, firstJournal,
