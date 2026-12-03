@@ -28,19 +28,19 @@ Statistics:
 1. Number and percentage of women as first and last authors
 2. Computation of Chi-Squared Values
 3. Yearly trends of women as first and last authors throughout the study period
-4. Percentage of women as first and last authors per each country of affiliation
-5. Yearly trends of women as first and last authors per each country of affiliation
-6. Percentage of women as first and last authors per each journal of publication
+4. Percentage of women as first and last authors for each country of affiliation
+5. Yearly trends of women as first and last authors for each country of affiliation
+6. Percentage of women as first and last authors for each journal of publication
 
 ### Extraction
 The code retrieves all the articles related to a specific query and time period via PubMed (NCBI). 
 Specific data were then retrieved directly from PubMed via NCBI API, like PMIDs, the names and surnames of authors, their authorships, the journal of publication, and the year of publication.
-The gender of the authors was retrieved via the gender_guesser library, which inferes gender from names. 
+The gender of the authors was retrieved via the gender_guesser library, which infers gender from names. 
 The country of affiliation of the authors was obtained via the OpenAlex API, using the PMIDs of the articles.
 
-Only the papers published on a journal with IF>=2 are kept, to investigate only high-impact journals. Moreover, non peer-reviewed scientific articles, such as comments or letters to the editor, were removed.
+Only the papers published in a journal with IF>=2 are kept, to investigate only high-impact journals. Moreover, non peer-reviewed scientific articles, such as comments or letters to the editor, were removed.
 
-Unfortunately, countries like China and Taiwan do not allow gender inference from names, due to reasons deeply-rooted in their culture. Accordingly, authors having affiliations in China and Taiwan were removed from the dataset, reducing significantly the risk of misgender and bias. 
+Authors affiliated with institutions in China and Taiwan were excluded because romanized Chinese given names are frequently gender-neutral, making name-based gender inference unreliable.
 
 A PRISMA pipeline was followed throughout.
 
@@ -51,14 +51,17 @@ The percentages of women authors were computed across the study period. In addit
 
 Yearly trends of women as first and last authors throughout the study period were studied, producing a time plot. Moreover, the different growth between first and last authors was analysed, aiming at producing a Gender Representation Gap (GRG) curve.
 
-The percentage of women as first and last authors was also analysed per each country of affiliation, discovering which countries had the highest percentage of women first and last authors and which, on the other hand, had the highest gender gap. 
-Moreover, yearly trends of women as first and last authors were also computed per each country, in order to analyse the growth of women authors in each nation, especially the best and the worst ones.
+The percentage of women as first and last authors was also analysed for each country of affiliation, discovering which countries had the highest percentage of women first and last authors and which, on the other hand, had the highest gender gap. 
+Moreover, yearly trends of women as first and last authors were also computed for each country, in order to analyse the growth of women authors in each nation, especially the best and the worst ones.
 
-Finally, the percentage of women as first and last authors was studied per each journal of publication.
+Finally, the percentage of women as first and last authors was studied for each journal of publication.
    
-In order to maintain statistical significance, a threshold was applied to both the number of articles published on specific journals and countries. In this way, the low-output journals and countries would not compromise the statistics.
+In order to maintain statistical significance, a threshold was applied to both the number of articles published in specific journals and countries. In this way, the low-output journals and countries would not compromise the statistics.
 
 ## Results
+Results will be made available upon publication of the manuscript.
+
+<!--
 The  following histogram shows the gendered authorships combinations:
 
 <div align="center">
@@ -77,7 +80,8 @@ The percentages of women first and last authors per journal of publication are s
 <img width="525" height="575" alt="Figure7" src="https://github.com/user-attachments/assets/31c60871-49ef-4ea4-baa1-8ba8835a4609" />
 </div>
 
-For complete results, please refer to the forthcoming manuscript.
+For complete results, please refer to the manuscript.
+-->
 
 ## Limitations
 A notable limitation is gender inference based on names, which may introduce classification errors. Moreover, only binary gender categories were considered, as non-binary identities cannot be determined solely from names, introducing a potential bias in gender classification.
@@ -114,5 +118,5 @@ If you use this code, the extraction pipeline, or the statistical analysis in yo
   title = {Automatic Bibliometric Study},
   year = {2026},
   version = {v1.0.0},
-  url = {[(https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study)]
+  url = {[(https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study)]}
 }
