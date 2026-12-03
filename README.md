@@ -118,5 +118,5 @@ If you use this code, the extraction pipeline, or the statistical analysis in yo
   title = {Automatic Bibliometric Study},
   year = {2026},
   version = {v1.0.0},
-  url = {[(https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study)]}
+  url = {https://github.com/DrGiovannaDalRi/Automatic-Bibliometric-Study}
 }
